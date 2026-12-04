@@ -35,16 +35,23 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '415'
-ht-degree: 1%
+source-wordcount: '429'
+ht-degree: 0%
 ---
 # 頻道傳訊同意
 
 Adobe Journey Optimizer B2B Edition會讀取儲存在Adobe Experience Platform XDM設定檔中的個人同意偏好設定，並在訊息傳送時強制執行，做為應用程式[治理控制項](../admin/governance.md)的一部分。 從頻道或下游傳訊提供者傳送內容之前，會先將選擇退出頻道的人排除在傳送之外。
 
 以下小節說明Journey Optimizer B2B Edition如何在每個支援的管道中評估訊息傳送時的同意情形。
+
+>[!NOTE]
+>
+>Journey Optimizer B2B Edition目前不支援下列與同意相關的功能：
+>
+>* AEP同意原則
+>* 行銷偏好屬性(`consents.marketing.preferred`)
 
 ## 電子郵件 {#email}
 
@@ -58,6 +65,7 @@ Adobe Journey Optimizer B2B Edition會讀取儲存在Adobe Experience Platform X
 
 * 全域選擇退出電子郵件的使用者可接收標示為可操作的電子郵件。
 * 不支援訂閱層級的偏好設定。
+* 如果您也使用生產Marketo Engage執行個體，請參閱[將電子郵件選擇退出與Marketo Engage](./opt-out-alignment.md)對齊。
 
 若要檢閱已傳送電子郵件的取消訂閱活動，請參閱[電子郵件效能報表](../dashboards/email-performance-dashboard.md)。
 
@@ -92,10 +100,3 @@ Adobe Journey Optimizer B2B Edition會讀取儲存在Adobe Experience Platform X
 * 如果全域WhatsApp屬性值(`consents.marketing.whatsApp.val`)存在，則會用來進行同意評估。
 * 如果全域屬性值不存在，但存在寄件者特定專案，則會使用寄件者特定專案進行同意評估。
 * 如果任一屬性都沒有值，則會將人員視為選擇退出。
-
-## 不支援 {#not-supported}
-
-Journey Optimizer B2B Edition目前不支援下列與同意相關的功能：
-
-* AEP同意原則
-* 行銷偏好屬性(`consents.marketing.preferred`)

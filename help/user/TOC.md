@@ -1,10 +1,10 @@
 ---
 user-guide-title: Journey Optimizer B2B Edition 文件
 user-guide-description: 了解 Adobe Journey Optimizer B2B Edition，以及如何利用其內建的生成式 AI 和領先業界的自動化來協調帳戶和購買群組歷程。
-source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 78%
+source-wordcount: '480'
+ht-degree: 77%
 ---
 
 # Journey Optimizer B2B Edition 使用手冊 {#user}
@@ -63,6 +63,9 @@ ht-degree: 78%
     + [外部節點](./journeys/external-nodes.md)
   + [歷程詳細資訊](./journeys/journey-details.md)
 + 歷程內容 {#journey-content}
+  + 管道行銷管理 {#channel-marketing}
+    + [同意概述](./content/channels-consent-preferences.md)
+    + [電子郵件選擇退出校準](./content/opt-out-alignment.md)
   + [簡訊頻道](./content/sms-authoring.md)
   + [WhatsApp 頻道](./content/whatsapp-authoring.md)
   + 電子郵件頻道 {#email-channel}
@@ -80,7 +83,6 @@ ht-degree: 78%
     + [網站體驗設計](./content/web-experience-design.md)
     + [單頁應用程式](./content/web-single-page-applications.md)
   + [自訂個人化權杖](./content/personalization-my-tokens.md)
-  + [同意偏好設定](./content/channels-consent-preferences.md)
 + 客群 {#audiences}
   + [Experience Platform對象](./audiences/account-audience-overview.md)
   + [鎖定外部對象](./audiences/target-external-audience.md)
