@@ -1,6 +1,6 @@
 ---
-title: 選取體驗事件和欄位
-description: 選取Experience Platform事件和欄位，以根據客戶行為在歷程中觸發即時決策。
+title: Select體驗事件和欄位
+description: Select Experience Platform事件和欄位，用於根據客戶行為在歷程中觸發即時決策。
 feature: Setup, Integrations
 role: Admin
 solution: Journey Optimizer B2B Edition, Experience Platform
@@ -26,19 +26,19 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b5346fc612e8664b7ddbbf40f07789d0c4069117
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: '1639'
+source-wordcount: '1650'
 ht-degree: 12%
 ---
-# 選取體驗事件和欄位
+# Select體驗事件和欄位
 
-管理員可以在體驗事件聯合結構描述中，選取特定的Adobe Experience Platform (AEP) [體驗事件](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/xdm/classes/experienceevent){target="_blank"}及其相關欄位。 選取後，使用者可以設定決策規則來監聽這些Experience事件，以根據近乎即時的事件資料啟用動態且鎖定的行銷活動動作。
+管理員可以在體驗事件聯合結構描述中，選取特定的Adobe Experience Platform (AEP) [體驗事件](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/classes/experienceevent){target="_blank"}及其相關欄位。 選取後，使用者可以設定決策規則來監聽這些Experience事件，以根據近乎即時的事件資料啟用動態且鎖定的行銷活動動作。
 
 ![影片](../../assets/do-not-localize/icon-video.svg){width="30"}[觀看概觀影片](#overview-video)
 >[!PREREQUISITES]
 >
->在Journey Optimizer B2B Edition中使用體驗事件和欄位需要啟用設定檔的體驗事件結構。 如需詳細資訊，請參閱Experience Platform教學課程中的[啟用即時客戶設定檔](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"}。
+>在Journey Optimizer B2B Edition中使用體驗事件和欄位需要啟用設定檔的體驗事件結構。 如需詳細資訊，請參閱Experience Platform教學課程中的[啟用即時客戶設定檔](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/enable-profiles){target="_blank"}。
 
 在歷程中使用AEP體驗事件有兩個步驟：
 
@@ -47,7 +47,7 @@ ht-degree: 12%
 1. 在歷程中，行銷人員會以兩種方式之一使用已設定的事件：
 
    * 新增&#x200B;_接聽事件_&#x200B;節點，[選取體驗事件](../journeys/listen-for-event-nodes.md#experience-events-account-people)以根據歷程期間的即時事件活動觸發歷程進展。
-   * 新增&#x200B;_依人員_&#x200B;節點分割的路徑，並在&#x200B;**[!UICONTROL 事件歷史記錄]**&#x200B;資料夾的事件[&#128279;](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering)上設定篩選的路徑。
+   * 新增&#x200B;_依人員_&#x200B;節點分割的路徑，並在&#x200B;**[!UICONTROL 事件歷史記錄]**&#x200B;資料夾的事件](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering)上設定[篩選的路徑。
 
 >[!BEGINSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 12%
 
 >[!NOTE]
 >
->為&#x200B;_[!UICONTROL Standard]_、_[!UICONTROL Relational]_&#x200B;或&#x200B;_[!UICONTROL Events]_&#x200B;選取XDM欄位時，僅支援基本資料型別（字串、整數、雙精度浮點數和布林值）。 不允許陣列和物件。
+>為&#x200B;_[!UICONTROL Standard]_、_[!UICONTROL Relational]_&#x200B;或&#x200B;_[!UICONTROL Events]_&#x200B;選取XDM欄位時，僅支援純量資料型別。 不允許陣列、對應和物件。 如需支援的資料型別及其值限制，請參閱[支援的欄位型別和限制](./xdm-field-management.md#field-types-limits)。
 
 >[!ENDSHADEBOX]
 
@@ -97,7 +97,7 @@ ht-degree: 12%
 
 若要讓體驗事件可供歷程中的&#x200B;_接聽事件_&#x200B;節點使用，請選取事件和支援的欄位。
 
-1. 按一下右上角的&#x200B;**[!UICONTROL 選取體驗事件]**。
+1. 按一下右上角的&#x200B;**[!UICONTROL Select體驗事件]**。
 
    此時會顯示事件詳細資訊頁面。 您可以在此頁面選擇事件型別和欄位。
 
@@ -105,27 +105,27 @@ ht-degree: 12%
 
 1. 選擇事件型別。
 
-   * 按一下&#x200B;**[!UICONTROL 選取事件型別]**。
+   * 按一下&#x200B;**[!UICONTROL Select事件型別]**。
 
    * 在對話方塊中，選擇事件型別。
 
      使用&#x200B;_[!UICONTROL 搜尋]_&#x200B;欄位，依名稱篩選顯示的清單。 使用&#x200B;**[!UICONTROL 僅顯示選取的欄位]**&#x200B;滑桿來檢閱目前的選取專案。
 
-     ![選取事件型別對話方塊](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
+     ![Select事件型別對話方塊](./assets/configurations-xdm-classes-select-event-type-dialog.png){width="450" zoomable="yes"}
 
-   * 按一下&#x200B;**[!UICONTROL 選取]**。
+   * 按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 為事件型別選擇一或多個欄位。
 
-   * 按一下&#x200B;**[!UICONTROL 選取欄位]**。
+   * 按一下&#x200B;**[!UICONTROL Select欄位]**。
 
    * 在對話方塊中，選取要用來作為相符事件限制條件的欄位。
 
      使用&#x200B;_[!UICONTROL 搜尋]_&#x200B;欄位，依名稱篩選顯示的清單。 使用&#x200B;**[!UICONTROL 僅顯示選取的欄位]**&#x200B;滑桿來檢閱目前的選取專案。
 
-     ![選取欄位對話方塊](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
+     ![Select欄位對話方塊](./assets/configurations-xdm-classes-select-fields-dialog.png){width="450" zoomable="yes"}
 
-   * 按一下&#x200B;**[!UICONTROL 選取]**。
+   * 按一下&#x200B;**[!UICONTROL Select]**。
 
 1. 在事件詳細資訊頁面中，按一下&#x200B;**[!UICONTROL 儲存]**。
 
@@ -139,11 +139,11 @@ _[!UICONTROL 事件]_&#x200B;索引標籤上的清單會顯示已儲存的事件
 
    ![按一下[更多]功能表圖示](./assets/configurations-xdm-classes-events-more-menu.png){width="500" zoomable="yes"}
 
-1. 按一下&#x200B;**[!UICONTROL 編輯欄位]**&#x200B;以開啟&#x200B;_[!UICONTROL 選取欄位]_&#x200B;對話方塊並新增更多欄位。
+1. 按一下&#x200B;**[!UICONTROL 編輯欄位]**&#x200B;以開啟&#x200B;_[!UICONTROL Select欄位]_&#x200B;對話方塊並新增更多欄位。
 
    您無法移除在使用此事件的歷程發佈後先前選取的欄位。
 
-1. 按一下&#x200B;**[!UICONTROL 選取]**&#x200B;以儲存您的選擇。
+1. 按一下&#x200B;**[!UICONTROL Select]**&#x200B;儲存您的選擇。
 
 ### 移除事件 {#remove-an-event}
 
@@ -494,4 +494,4 @@ _[!UICONTROL 事件]_&#x200B;索引標籤上的清單會顯示已儲存的事件
 
 ## 概觀影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3448694/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3448637/?learn=on)
