@@ -131,7 +131,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
 若要選擇透過&#x200B;**[!UICONTROL 更新帳戶設定檔]**&#x200B;或&#x200B;**[!UICONTROL 更新人員設定檔]**&#x200B;歷程動作修改的欄位，請設定可更新的欄位。
 
-在設定可更新欄位之前，這些欄位必須位於自訂資料集中。 如需自訂資料集工作流程的逐步解說，請參閱[建立資料集並擷取資料](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"}，並使用&#x200B;**[!UICONTROL 從結構描述建立資料集]**&#x200B;選項。 此資料集可用來隔離可更新的欄位。 所有可更新欄位都必須在此資料集中。
+在設定可更新欄位之前，這些欄位必須位於自訂資料集中。 如需自訂資料集工作流程的逐步解說，請參閱[建立資料集並擷取資料](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data#){target="_blank"}，並使用&#x200B;**[!UICONTROL 從結構描述建立資料集]**&#x200B;選項。 此資料集可用來隔離可更新的欄位。 所有可更新欄位都必須在此資料集中。
 
 >[!IMPORTANT]
 >
@@ -152,7 +152,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
 ### 關聯式結構描述
 
-關聯式結構描述可讓您建立自訂資料類別。 透過存取多個資料集，您可以建立專為資料需求量身打造的類別。 在歷程決定和電子郵件個人化中，針對商業實體（例如購買、授權和事件註冊）使用[關聯式結構描述](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/relational#)。 您最多可以選取20個結構描述，以及每個結構描述最多50個欄位。
+關聯式結構描述可讓您建立自訂資料類別。 透過存取多個資料集，您可以建立專為資料需求量身打造的類別。 在歷程決定和電子郵件個人化中，針對商業實體（例如購買、授權和事件註冊）使用[關聯式結構描述](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/xdm/schema/relational#)。 您最多可以選取20個結構描述，以及每個結構描述最多50個欄位。
 
 有多個功能可支援使用已設定的關聯式結構描述和欄位：
 
