@@ -348,7 +348,7 @@ ht-degree: 6%
 
 **範例**
 
-下列作業會傳回價格最高的前五個訂單中的第一個。 有關`topN`函式的詳細資訊可在陣列[&#128279;](#first-n)區段的第一個`n`中找到。
+下列作業會傳回價格最高的前五個訂單中的第一個。 有關`topN`函式的詳細資訊可在陣列](#first-n)區段的[第一個`n`中找到。
 
 ```sql
 {%= head(topN(orders,price, 5)) %}
@@ -1673,7 +1673,7 @@ Some edu specific content
 
 >[!AVAILABILITY]
 >
->此功能限量提供。 請聯絡您的 Adobe 代表以取得存取權。
+>此功能為有限可用性。 請聯絡您的 Adobe 代表以取得存取權。
 
 使用`executionMetadata`以動態方式擷取自訂索引鍵/值組並儲存至訊息執行內容。
 
@@ -1695,7 +1695,7 @@ Some edu specific content
 
 **運作方式**
 
-從行銷活動或歷程內的管道內容中選取任何元素，並使用個人化編輯器將`executionMetadata`協助程式新增至此元素。
+Select促銷活動或歷程中管道內容的任何元素，並使用個人化編輯器將`executionMetadata`協助程式新增至此元素。
 
 >[!NOTE]
 >
