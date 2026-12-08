@@ -79,4 +79,4 @@ Remove a member of the buying group.
 
 ## 作法影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509273/?captions=chi_hant&learn=on)
