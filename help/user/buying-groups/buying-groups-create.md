@@ -1,6 +1,6 @@
 ---
 title: 建立購買群組
-description: 在Journey Optimizer B2B edition中，針對鎖定客戶歷程選取解決方案興趣和客戶對象，以建立自動購買群組。
+description: 在Journey Optimizer B2B Edition中針對鎖定客戶歷程選取解決方案興趣和客戶對象，以建立自動購買群組。
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,13 +20,11 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 3%
-
 ---
-
 # 建立購買群組
 
 建立購買群組後，便可在透過[解決方案興趣](./solution-interests.md)的帳戶歷程中使用。
@@ -47,9 +45,9 @@ ht-degree: 3%
 
 ## 元件
 
-1. 選取您要使用的每個元件：
+1. Select您要使用的每個元件：
 
-   * **[!UICONTROL 方案興趣]** — 從清單中選取方案興趣。
+   * **[!UICONTROL 解決方案興趣]** — 從清單中Select解決方案興趣。
 
    * **[!UICONTROL 帳戶對象]** — 按一下#並從清單中選取帳戶對象。
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## 作法影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3451772/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509273/?captions=chi_hant&learn=on)

@@ -30,20 +30,18 @@ topic_v2:
     internal-label: Administration
 autotag-review: 2026-03-27T22:30:01.860Z
 TQID: https://experienceleague.adobe.com/csxH8-xWFB4SJT7s5Omra8tNnz4VsiJuNr3Ujzt-YC4
-source-git-commit: d7237ad4dfb17b8177315d942bb273422153ce23
+source-git-commit: d2a9548d3dd6c9b5e7b372399585d9586afe2091
 workflow-type: tm+mt
-source-wordcount: 1140
-ht-degree: 70%
-
+source-wordcount: '1327'
+ht-degree: 61%
 ---
-
 # xdm欄位管理
 
 體驗資料模型(XDM)欄位是結構描述元素，可為[!DNL Journey Optimizer B2B Edition]應用程式提供資料。 將XDM欄位用作歷程節點、購買群組中的篩選器和限制，以及用於內容功能，例如電子郵件個人化和條件式內容。
 
-結構描述會根據標準XDM設定檔來定義欄位。 標準XDM設定包含個別設定檔、企業帳戶和體驗事件。 關聯式結構描述也會定義欄位，讓您以類似傳統關聯式資料庫的方式來模型化結構化資料。
+結構描述會根據標準XDM設定檔來定義欄位。 標準XDM設定包含個別設定檔、企業帳戶和體驗事件。 關聯式結構描述也會定義欄位，讓您能以類似傳統關聯式資料庫的方式建立結構化資料模型。
 
-Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多欄位。 周遊XDM結構描述樹狀結構需要時間。 XDM欄位管理只顯示與您的歷程、購買群組和個人化相關的欄位，藉此簡化欄位選擇。  管理員可啟用這些欄位以用於Journey Optimizer B2B edition，包括唯讀或可編輯的欄位。
+Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多欄位。 瀏覽 XDM 結構描述樹狀結構需要時間。 XDM欄位管理只顯示與您的歷程、購買群組和個人化相關的欄位，藉此簡化欄位選擇。  管理員可啟用這些欄位以用於Journey Optimizer B2B edition，包括唯讀或可編輯的欄位。
 
 瞭解XDM並與資料工程師或B2B客戶資料平台(CDP)資料模型利害關係人合作的管理員會使用以下步驟為[!DNL Journey Optimizer B2B Edition]設定XDM欄位。
 
@@ -57,6 +55,25 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
    * 使用&#x200B;**[!UICONTROL 事件]**&#x200B;索引標籤來[選取特定AEP體驗事件及其相關欄位](./configure-aep-events.md)，以用於歷程事件節點。
 
+## 支援的欄位型別和限制 {#field-types-limits}
+
+[!DNL Journey Optimizer B2B Edition]將您選取的每個XDM欄位對應到相容的欄位型別。 目標型別的限制可以比XDM結構描述更嚴格。 例如，XDM字串欄位沒有預設長度限制，但[!DNL Journey Optimizer B2B Edition]將字串值限製為255或2,000個字元。
+
+下表列出支援的XDM型別以及套用至其值的限制：
+
+| XDM型別 | Journey Optimizer B2B Edition型別 | 限制 |
+| --- | --- | --- |
+| 字串 | 字串 | [預設XDM欄位](./field-mapping.md)有255個字元。 其他受管理欄位有2,000個字元。 |
+| 數字（兩次） | 浮點數 | 小數值可能會四捨五入。 |
+| 整數、長、短、位元組 | 整數 | -2,147,483,648至2,147,483,647 |
+| 布林值 | 布林值 | `true`或 `false` |
+| 日期 | 日期 | 1000到9999年 |
+| 日期時間 | 日期時間 | 1000到9999年 |
+
+不支援物件、對應和陣列型別。 列舉欄位會使用其基礎型別的限制。 例如，字串列舉欄位使用字串限制。
+
+若是個人自訂字串屬性，系統會裁剪超過2,000個字元的值。 帳戶和機會同步會拒絕超限值，錯誤為610。
+
 ## 欄位選擇
 
 >[!IMPORTANT]
@@ -65,6 +82,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
 使用下列指南進行欄位選擇：
 
+* Select僅欄位具有[支援的欄位型別](#field-types-limits)，並確定其值在每個型別的限制內。
 * 您只能在歷程中使用結構描述後新增欄位。
 * 刪除、重新命名或變更欄位型別可能會導致歷程功能問題。 操控結構時請小心。
 * 請勿重新命名或刪除結構描述，或修改關聯式結構描述中的索引鍵。
@@ -101,7 +119,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
 當您選擇&#x200B;**[!UICONTROL 受管理的欄位]**&#x200B;時，_選取欄位_&#x200B;對話方塊會列出所有可設定的欄位。
 
-1. 為每個XDM結構描述選取最多100個欄位。
+1. Select每個XDM結構描述最多100個欄位。
 
    使用&#x200B;_[!UICONTROL 搜尋]_&#x200B;欄位，依名稱篩選顯示的清單。 使用&#x200B;**[!UICONTROL 僅顯示選取的欄位]**&#x200B;滑桿來檢閱目前的選取專案。
 
@@ -120,9 +138,9 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 >可更新欄位的護欄：
 >
 >* 結構描述 — 結構描述必須使用B2B人員主要身分(`b2b.personKey.sourceKey`)。 在XDM個別設定檔類別上，結構描述中的任何必要欄位都必須是系統定義的，例如`identityMap`或`personID`。
->* 資料集 — 請勿將已使用的資料集用於其他用途。 最佳實務是建立專屬的資料集，以專門儲存可更新欄位。 為每個XDM結構描述使用個別的資料集。
+>* 資料集 — 請勿使用已用於其他用途的資料集。 最佳做法是建立專屬的資料集，以專門儲存可更新欄位。 為每個XDM結構描述使用個別的資料集。
 
-為個別設定檔建立資料集，並為企業帳戶建立另一個資料集。 在設定程式期間選取每個新資料集：
+為個體輪廓建立資料集，並為企業帳戶建立另一個資料集。 在設定過程中選取每個新資料集：
 
 1. 針對&#x200B;**[!UICONTROL 資料集]**，選取您建立的新資料來源。
 
@@ -134,7 +152,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
 ### 關聯式結構描述
 
-關聯式結構描述可讓您建立自訂資料類別。 您可以存取多個資料集，建立依資料需求量身打造的類別。 在歷程決定和電子郵件個人化中，針對商業實體（例如購買、授權和事件註冊）使用[關聯式結構描述](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/xdm/schema/relational#)。 您最多可以選取20個結構描述，以及每個結構描述最多50個欄位。
+關聯式結構描述可讓您建立自訂資料類別。 透過存取多個資料集，您可以建立專為資料需求量身打造的類別。 在歷程決定和電子郵件個人化中，針對商業實體（例如購買、授權和事件註冊）使用[關聯式結構描述](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/xdm/schema/relational#)。 您最多可以選取20個結構描述，以及每個結構描述最多50個欄位。
 
 有多個功能可支援使用已設定的關聯式結構描述和欄位：
 
@@ -179,7 +197,7 @@ Adobe Experience Platform (AEP)結構描述通常包含複雜階層中的許多�
 
    ![在對話方塊中選取關聯式結構描述](./assets/xdm-classes-relational-select-schema-dialog.png){width="500" zoomable="yes"}
 
-1. 輸入名稱空間或使用預設名稱空間。 按一下&#x200B;**[!UICONTROL 下一步]**。
+1. 輸入命名空間或使用預設命名空間。 按一下&#x200B;**[!UICONTROL 下一步]**。
 
    您只能設定名稱空間一次，且無法還原此動作。
 

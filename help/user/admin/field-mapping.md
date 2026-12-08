@@ -22,16 +22,14 @@ topic_v2:
     internal-label: Data management
 autotag-review: 2026-03-27T22:51:15.469Z
 TQID: https://experienceleague.adobe.com/7GJOfL-V3OmCfzdgBIMFSxxLgwpw2Yuk0iBbmModKqQ
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 1d739148fbf05e510451628fe49892c016211d1b
 workflow-type: tm+mt
-source-wordcount: 1221
-ht-degree: 100%
-
+source-wordcount: '1242'
+ht-degree: 98%
 ---
-
 # 預設XDM欄位
 
-帳戶對象資料同時儲存為XDM商業帳戶和XDM商業人士類別中的屬性。 資料會定期在Adobe Experience Platform和Journey Optimizer B2B edition之間同步。 以下各節列出預設屬性集。
+帳戶對象資料同時儲存為XDM商業帳戶和XDM商業人士類別中的屬性。 資料會定期在Adobe Experience Platform和Journey Optimizer B2B edition之間同步。 以下各節列出預設屬性集。 如需適用於這些和其他受管理欄位的資料型別和值限制，請參閱[支援的欄位型別和限制](./xdm-field-management.md#field-types-limits)。
 
 >[!TIP]
 >
@@ -39,7 +37,7 @@ ht-degree: 100%
 
 >[!NOTE]
 >
->Data Mirror和關聯式結構描述可供Adobe Journey Optimizer Orchestrated行銷活動授權持有人使用。 視您的授權和功能啟用而定，它們也會以限量版的形式提供給Customer Journey Analytics使用者。 請聯絡您的Adobe代表以取得存取權。 關聯式結構描述也可作為Adobe Journey Optimizer B2B edition的限量版使用。
+>Data Mirror和關聯式結構描述可供Adobe Journey Optimizer Orchestrated行銷活動授權持有人使用。 視您的授權和功能啟用而定，它們也會以限量版的形式提供給Customer Journey Analytics使用者。 請聯絡您的Adobe代表以取得存取權。 關聯式結構描述也會以限制發佈版本提供給 Adobe Journey Optimizer B2B Edition。
 
 ## XDM商業帳戶個人關係屬性
 
@@ -68,8 +66,8 @@ ht-degree: 100%
 | `mobilePhone.number` | 數字 | 手機號碼 | 字串 | 與個人關聯的行動電話號碼。 |
 | `person.birthDate` | 出生日期(YYYY-MM-DD) | 出生日期 | 字串 | 個人出生的完整日期。 YYYY-MM-DD |
 | `person.name.courtesyTitle` | 尊稱 | 問候語 | 字串 | 通常是人員的職稱、尊稱或稱呼語的縮寫。 在開場白中，courtesyTitle用於完整或姓氏的前面。 例如，「先生」、「女士」或「博士」。 |
-| `person.name.firstName` | 名字 | 名字 | 字串 | 在姓名的語言中最常被接受的書寫順序的第一個姓名區段。 在許多文化中，這是個人偏好名稱或名字。 FirstName和lastName屬性的引入是為了與現有系統保持相容性，現有系統以簡化、非語意和無法國際化的方式模型化名稱。 使用`xdm:fullName`永遠是較好的。 |
-| `person.name.lastName` | 姓氏 | 姓氏 | 字串 | 在姓名的語言中最常被接受的書寫順序的最後一個姓名區段。 在許多文化中，這是繼承的姓氏、父名或母名。 FirstName和lastName屬性的引入是為了與現有系統保持相容性，現有系統以簡化、非語意和無法國際化的方式模型化名稱。 使用`xdm:fullName`永遠是較好的。 |
+| `person.name.firstName` | 名字 | 名字 | 字串 | 在姓名的語言中最常被接受的書寫順序的第一個姓名區段。 在許多文化中，這是偏好的個人名稱或名字。 FirstName和lastName屬性的引入是為了與現有系統保持相容性，現有系統以簡化、非語意和無法國際化的方式模型化名稱。 使用`xdm:fullName`永遠是較好的。 |
+| `person.name.lastName` | 姓氏 | 姓氏 | 字串 | 在姓名的語言中最常被接受的書寫順序的最後一個姓名區段。 在許多文化中，這是繼承的家族名稱、姓氏、父名或母名。 FirstName和lastName屬性的引入是為了與現有系統保持相容性，現有系統以簡化、非語意和無法國際化的方式模型化名稱。 使用`xdm:fullName`永遠是較好的。 |
 | `person.name.middleName` | 中間名 | 中間名 | 字串 | 名字和姓氏之間提供的中間名、備用名或附加名。 |
 | `workAddress.city ` | 城市 | 城市 | 字串 | 城市的名稱。 |
 | `workAddress.country` | 國家/地區 | 國家/地區 | 字串 | 政府管理的領土的名稱。 除了`xdm:countryCode`，它是自由格式的欄位，可以有任何語言的國家名稱。 |
@@ -77,10 +75,10 @@ ht-degree: 100%
 | `workAddress.state` | 狀態 | 狀態 | 字串 | 地址的州名。 它是一個自由格式的欄位。 |
 | `workAddress.street1` | 街道1 | 地址 | 字串 | 主要街道層級資訊、公寓號碼、街道號碼和街道名稱。 |
 | `workEmail.address` | 地址 | 電子郵件地址 | 字串 | **必要欄位** <br/>技術位址，例如，RFC2822和後續標準中通常定義的`<name@domain.com>`。 |
-| `workEmail.status` | 狀態 | 電子郵件暫停 | 字串 | 使用電子郵件地址能力的指示。 |
+| `workEmail.status` | 狀態 | 電子郵件暫停 | 字串 | 指出是否可使用該電子郵件地址。 |
 | `workPhone.number` | 數字 | 電話號碼 | 字串 | 公司電話號碼。 |
 
-## XDM商業帳戶屬性
+## XDM企業帳戶屬性
 
 >[!IMPORTANT]
 >
@@ -91,7 +89,7 @@ ht-degree: 100%
 | `accountBillingAddress.city` | 城市 | 城市 | 字串 | 帳單地址中使用的城市名稱。 |
 | `accountBillingAddress.country` | 國家/地區 | 國家/地區 | 字串 | 帳單地址中使用的政府管理區域名稱。 除了`xdm:countryCode`，它是自由格式的欄位，可以有任何語言的國家名稱。 |
 | `accountBillingAddress.postalCode` | 郵遞區號 | 地址郵遞區號 | 字串 | 帳單地址所在位置的郵遞區號。 郵遞區號並非適用於所有國家/地區。 在某些國家/地區，它僅包含郵遞區號的一部分。 |
-| `accountBillingAddress.region` | 區域 | 地址區域 | 字串 | 帳單地址的地區、國家或地區部分。 |
+| `accountBillingAddress.region` | 區域 | 地址區域 | 字串 | 帳單地址中的區域、郡或地區部分。 |
 | `accountBillingAddress.state` | 狀態 | 狀態 | 字串 | 帳單地址的州名。 它是一個自由格式的欄位。 |
 | `accountBillingAddress.street1` | 街道1 | 街道1 | 字串 | 帳單地址的主要街道層級資訊，通常包含公寓號碼、街道號碼和街道名稱。 |
 | `accountName` | 名稱 | 名稱 | 字串 | **必要的欄位** <br/>公司名稱。 此欄位允許最多255個字元。 |
