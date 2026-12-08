@@ -1,6 +1,6 @@
 ---
 title: 建立購買群組
-description: 在Journey Optimizer B2B edition中，針對鎖定客戶歷程選取解決方案興趣和客戶對象，以建立自動購買群組。
+description: 在Journey Optimizer B2B Edition中針對鎖定客戶歷程選取解決方案興趣和客戶對象，以建立自動購買群組。
 feature: Buying Groups
 role: User
 exl-id: 60d0a5f3-cd12-4c36-bdc4-c37c4913ac0a
@@ -20,13 +20,11 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:45:20.382Z
 TQID: https://experienceleague.adobe.com/qHzxSCz9m5JzAbc6g0v2y5m4nXs7O2-TALzA-PjA3GE
-source-git-commit: 9baf03a1ddc1733385b0398ffadde8f548c431cc
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
-source-wordcount: 281
+source-wordcount: '281'
 ht-degree: 3%
-
 ---
-
 # 建立購買群組
 
 建立購買群組後，便可在透過[解決方案興趣](./solution-interests.md)的帳戶歷程中使用。
@@ -37,19 +35,19 @@ ht-degree: 3%
 
    ![按一下「建立購買群組」](./assets/buying-groups-create.png){width="700" zoomable="yes"}
 
-1. 按照每個頁面上的提示進行，然後按一下[下一步]&#x200B;**以繼續。**
+1. 按照每個頁面上的提示進行，然後按一下[下一步]]**以繼續。**[!UICONTROL 
 
 ![影片](../../assets/do-not-localize/icon-video.svg){width="30"} [觀看作法影片](#how-to-video)
 
 ## 指導頁面
 
-第一頁提供建立購買群組所需之先決條件/元件的相關指引。 如果您知道已具備必要的元件，請按一下[下一步] **&#x200B;**。
+第一頁提供建立購買群組所需之先決條件/元件的相關指引。 如果您知道已具備必要的元件，請按一下[下一步] ****。
 
 ## 元件
 
-1. 選取您要使用的每個元件：
+1. Select您要使用的每個元件：
 
-   * **[!UICONTROL 方案興趣]** — 從清單中選取方案興趣。
+   * **[!UICONTROL 解決方案興趣]** — 從清單中Select解決方案興趣。
 
    * **[!UICONTROL 帳戶對象]** — 按一下#並從清單中選取帳戶對象。
 
@@ -57,11 +55,11 @@ ht-degree: 3%
 
    ![按一下「建立購買群組」](./assets/buying-groups-create-components.png){width="700" zoomable="yes"}
 
-1. 在您選取方案興趣和帳戶對象後，按一下[建立]。**&#x200B;**
+1. 在您選取方案興趣和帳戶對象後，按一下[建立]。****
 
 ## 確認
 
-確認對話方塊提供購買群組流程的摘要，以及預估完成時間。 若要確認並啟動程式，請按一下[建立]。**&#x200B;**
+確認對話方塊提供購買群組流程的摘要，以及預估完成時間。 若要確認並啟動程式，請按一下[建立]。****
 
 ![建立購買群組確認對話方塊](./assets/buying-groups-create-confirm.png){width="400" zoomable="yes"}
 
@@ -81,4 +79,4 @@ Remove a member of the buying group.
 
 ## 作法影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3451772/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)

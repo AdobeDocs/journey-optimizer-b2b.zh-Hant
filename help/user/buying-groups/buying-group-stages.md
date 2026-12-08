@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -91,9 +91,9 @@ ht-degree: 2%
 
    重複此步驟，直到您具備模型所需的階段為止。
 
-   為模型![&#128279;](assets/stages-model-stages-added.png){width="700" zoomable="yes"}定義的階段
+   為模型](assets/stages-model-stages-added.png){width="700" zoomable="yes"}定義的![階段
 
-1. 在您滿意已定義的階段後，請按一下[儲存]。**&#x200B;**
+1. 在您滿意已定義的階段後，請按一下[儲存]。****
 
    >[!IMPORTANT]
    >
@@ -111,9 +111,9 @@ ht-degree: 2%
 
    此動作會開啟&#x200B;_[!UICONTROL 編輯階段規則]_&#x200B;對話方塊，您可以在其中定義流程的邏輯。
 
-   當您設定選項時，有一些內建的護欄和傳訊功能，可協助您避免流程中出現邏輯錯誤。 您可以按一下[取消]__&#x200B;關閉對話方塊並返回[階段]_索引標籤頁，而不進行任何變更。_
+   當您設定選項時，有一些內建的護欄和傳訊功能，可協助您避免流程中出現邏輯錯誤。 您可以按一下[取消]__&#x200B;關閉對話方塊並返回[階段]]_索引標籤頁，而不進行任何變更。_[!UICONTROL 
 
-1. 在&#x200B;_[!UICONTROL 選取階段]_&#x200B;區段中，指定流程的開始和結束階段：
+1. 在&#x200B;_[!UICONTROL Select階段]_&#x200B;區段中，指定流量的開始和結束階段：
 
    * **[!UICONTROL 進入點階段]** （必要） — 為購買群組商機指定一或多個進入階段。
 
@@ -166,7 +166,7 @@ ht-degree: 2%
 
    * 捲動至底部，然後按一下&#x200B;**[!UICONTROL 新增階段]**，視需要為模型定義新的階段。
 
-1. 在您滿意已定義的階段後，請按一下[儲存]。**&#x200B;**
+1. 在您滿意已定義的階段後，請按一下[儲存]。****
 
    您也可以按一下&#x200B;_[!UICONTROL 取消]_&#x200B;關閉對話方塊，並返回模型詳細資訊頁面，而不做任何變更。
 
@@ -178,7 +178,7 @@ ht-degree: 2%
 
    請參閱[設定工作流程和轉換規則](#configure-the-workflow-and-transition-rules)，以取得有關這些選項以及它們如何影響模型流程的詳細資訊。
 
-1. 當您對已定義的轉換規則感到滿意時，請按一下[儲存]。**&#x200B;**
+1. 當您對已定義的轉換規則感到滿意時，請按一下[儲存]。****
 
    您也可以按一下&#x200B;_[!UICONTROL 取消]_&#x200B;關閉對話方塊，並返回模型詳細資訊頁面，而不做任何變更。
 
@@ -232,7 +232,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 針對您想要與購買群組階段模式產生關聯的每個現有解決方案興趣，請開啟解決方案興趣詳細資料並新增模式。 當您[建立感興趣的解決方案](./solution-interests.md#create-a-solution-interest)時，您也可以將模型新增到屬性中。
 
-1. 選取&#x200B;_[!UICONTROL 方案興趣]_&#x200B;標籤。
+1. Select _[!UICONTROL 方案興趣]_&#x200B;標籤。
 
 1. 使用下列其中一種方法，開啟您要編輯之解決方案感興趣的屬性：
 
@@ -241,9 +241,9 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
    ![方案興趣更多選單](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. 選取&#x200B;**[!UICONTROL 購買群組階段模型]**&#x200B;以使用購買群組階段進度（選擇性）。
+1. Select **[!UICONTROL 購買群組階段模型]**&#x200B;以使用購買群組階段進度（選擇性）。
 
-   ![選取方案興趣的購買群組階段模型](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![Select購買群組針對方案興趣的階段模型](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. 如有需要，請變更&#x200B;**[!UICONTROL 更新現有的購買群組]**&#x200B;設定。
 
@@ -299,7 +299,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. 在右側的節點屬性中，選擇&#x200B;**[!UICONTROL 人員]**&#x200B;進行分割。
 
-   保留用於條件&#x200B;_的_&#x200B;屬性的預設值&#x200B;**[!UICONTROL 僅保留為]**&#x200B;人員屬性。
+   保留用於條件&#x200B;]_的_[!UICONTROL &#x200B;屬性的預設值&#x200B;**[!UICONTROL 僅保留為]**&#x200B;人員屬性。
 
 1. 若要定義適用於&#x200B;_[!UICONTROL 路徑1]_&#x200B;的條件，請按一下&#x200B;**[!UICONTROL 套用條件]**。
 
@@ -343,9 +343,9 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. 若要更新購買群組階段，請定義動作。
 
-   * 若要在帳戶&#x200B;**上執行**&#x200B;動作，請選取&#x200B;**[!UICONTROL 更新購買群組階段]**。
+   * 若要在帳戶&#x200B;]**上執行**[!UICONTROL &#x200B;動作，請選取&#x200B;**[!UICONTROL 更新購買群組階段]**。
 
-   * 針對&#x200B;**[!UICONTROL 選取方案興趣]**，選取與購買群組階段模型相關聯的方案。
+   * 針對&#x200B;**[!UICONTROL Select方案興趣]**，請選取與購買群組階段模型相關聯的方案。
 
    * 對於&#x200B;**[!UICONTROL 新階段]**，請選取階段以轉換帳戶。
 
@@ -367,7 +367,7 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 1. 在右側的節點屬性中，為事件型別選擇&#x200B;**[!UICONTROL 帳戶]**。
 
-1. 針對&#x200B;**[!UICONTROL 選取帳戶事件]**，請選擇&#x200B;**[!UICONTROL 購買群組階段中的變更]**。
+1. 針對&#x200B;**[!UICONTROL Select帳戶事件]**，請選擇&#x200B;**[!UICONTROL 購買群組階段變更]**。
 
 1. 按一下&#x200B;**[!UICONTROL 編輯事件]**&#x200B;並定義事件的詳細資料。
 
@@ -387,4 +387,4 @@ Status - Live, Draft. If a draft stage model is Published, then its status is up
 
 ## 概觀影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3448705/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)
