@@ -23,9 +23,9 @@ topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
 autotag-review: '2026-09-29T00:00:00.000Z'
-source-git-commit: ddeb4c1a777efa3449470a32784065a14eb6e7d1
+source-git-commit: 714fcbbd652b0f17461b0575f6683eb75bd91d59
 workflow-type: tm+mt
-source-wordcount: '4862'
+source-wordcount: '4889'
 ht-degree: 6%
 ---
 
@@ -38,6 +38,8 @@ ht-degree: 6%
 **`AJOB2B-<datasetVersion>-<entity>`**
 
 在這裡，`<entity>`說明資訊，例如`person`、`account_relational`或`person_event`。 `<datasetVersion>`會識別資料集欄位定義的版本。 區段標題會顯示記錄的名稱；您的[!DNL Experience Platform]環境可能也包含舊版。
+
+若要使用這些資料集分析歷程成員資格、記錄的歷程步驟、活動時間表、帳戶詳細資料和購買群組，請參閱[資料集查詢](./aep-query-examples.md)中的[!DNL Query Service]範例。
 
 如需支援這些匯出的名稱空間和結構描述設定，請參閱[B2B名稱空間和結構描述](./namespaces-schemas.md)。
 
@@ -70,7 +72,7 @@ ht-degree: 6%
 | 人員及其電子郵件偏好設定 | `person` |
 | 帳戶詳細資料和個人聯絡詳細資訊 | `account_relational`, `person_relational` |
 | 哪些人員與帳戶相關聯 | `account_member`, `account_person` |
-| 購買群組、其成員及狀態變更 | `buying_group`, `buying_group_member`, `buying_group_event` |
+| 購買群組、其成員以及狀態和階段變更 | `buying_group`, `buying_group_member`, `buying_group_event` |
 | 帳戶歷程與參與帳戶 | `account_journey`, `account_journey_member`, `account_event` |
 | 個人歷程與參與人員 | `person_journey`, `person_journey_member` |
 | 歷程中的步驟 | `account_journey_node`, `person_journey_node`, `journey_node` |
@@ -99,9 +101,9 @@ ht-degree: 6%
 | `personKey.sourceKey` |  | 用於比對相關記錄的完整人員識別碼。 |
 | `identityMap` |  | 可協助[!DNL Experience Platform]辨識您連線資料中相同使用者的其他識別碼。 |
 | `consents.marketing.email.val` |  | 電子郵件行銷偏好設定： `n`表示選擇退出；`y`表示此欄位中未記錄任何選擇退出。 僅此欄位無法建立傳送行銷電子郵件的許可權。 |
-| `consents.marketing.email.time` |  | 電子郵件偏好設定上次更新的日期與時間。 |
+| `consents.marketing.email.time` |  | 用於匯出電子郵件偏好設定的人員記錄更新時間。 當電子郵件偏好設定本身變更時，不一定會發生此情況。 |
 | `consents.marketing.email.reason` |  | 提供選擇退出的原因（僅在取消訂閱時設定）。 |
-| `isDeleted` |  | 此人員記錄是否標籤為已刪除。 |
+| `isDeleted` |  | 個人記錄是否標籤為已刪除。 此旗標不是刪除[!DNL Real-Time Customer Profile]的要求。 |
 
 >[!NOTE]
 >
@@ -125,7 +127,7 @@ ht-degree: 6%
 
 ## `AJOB2B-1_5_4-buying_group`
 
-每筆記錄會說明與帳戶相關的購買群組，包括其名稱、狀態、解決方案興趣，以及參與和完整度分數。 目前未填入購買群組階段。
+每筆記錄會描述與帳戶相關的購買群組，包括其名稱、狀態、目前階段、解決方案興趣，以及參與和完整度分數。
 
 **格式：**&#x200B;相關記錄格式
 
@@ -138,13 +140,9 @@ ht-degree: 6%
 | `accountID` | 符合`AJOB2B-1_5_4-account_relational` (`_id`) | 相關帳戶識別碼。 |
 | `solutionInterest` |  | 解決方案興趣標籤。 |
 | `buyingGroupStatus` |  | 狀態。 |
-| `buyingGroupStage` |  | 購買群組階段名稱。 |
+| `buyingGroupStage` |  | 目前階段名稱，階段和已核准階段版本可用時。 |
 | `isDeleted` |  | 此記錄是否標籤為已刪除。 |
 | `lastUpdatedDate` |  | 上次修改時間。 |
-
->[!NOTE]
->
->**可用性備註：** `buyingGroupStage`目前為空白。 請勿使用它來依階段篩選或分組購買群組。
 
 ## `AJOB2B-1_5_4-buying_group_member`
 
@@ -273,7 +271,7 @@ ht-degree: 6%
 
 `eventType`提供有關所發生事件的資訊。 下表說明每種活動的欄位。
 
-這些事件目前未填入`lastUpdatedDate`。 使用`timestamp`作為活動日期。
+`timestamp`是活動的日期。 `lastUpdatedDate`是記錄的最新資料更新。
 
 ### 帳戶已新增至歷程(`account.addAccountToJourney`)
 
@@ -286,7 +284,7 @@ ht-degree: 6%
 | `journeyID` | 符合`AJOB2B-1_5_4-account_journey` (`_id`) | 歷程識別碼。 |
 | `journeyNodeID` | 符合`AJOB2B-1_5_4-account_journey_node` (`_id`) | 歷程節點識別碼。 |
 | `buyingGroupID` | 符合`AJOB2B-1_5_4-buying_group` (`_id`) | 當歷程新增是購買群組歸因時，購買群組識別碼。 |
-| `lastUpdatedDate` |  | 記錄更新時間。 目前空白；使用活動日期的時間戳記。 |
+| `lastUpdatedDate` |  | 記錄的最新資料更新。 |
 
 ### 已從歷程移除帳戶(`account.removeAccountFromJourney`)
 
@@ -299,7 +297,7 @@ ht-degree: 6%
 | `journeyID` | 符合`AJOB2B-1_5_4-account_journey` (`_id`) | 歷程識別碼。 |
 | `journeyNodeID` | 符合`AJOB2B-1_5_4-account_journey_node` (`_id`) | 歷程節點識別碼。 |
 | `buyingGroupID` | 符合`AJOB2B-1_5_4-buying_group` (`_id`) | 購買群組識別碼，當歷程移除是購買 — 群組歸因時。 |
-| `lastUpdatedDate` |  | 記錄更新時間。 目前空白；使用活動日期的時間戳記。 |
+| `lastUpdatedDate` |  | 記錄的最新資料更新。 |
 
 ### 帳戶在歷程步驟之間移動(`account.changeAccountJourneyNode`)
 
@@ -311,15 +309,17 @@ ht-degree: 6%
 | `accountID` | 符合`AJOB2B-1_5_4-account_relational` (`_id`) | 帳戶識別碼。 |
 | `journeyID` | 符合`AJOB2B-1_5_4-account_journey` (`_id`) | 歷程識別碼。 |
 | `journeyNodeID` | 符合`AJOB2B-1_5_4-account_journey_node` (`_id`) | 歷程節點識別碼。 |
-| `previousJourneyNodeID` | 參考`AJOB2B-1_5_4-account_journey_node` (`_id`)；值可能不相符 | 上一個歷程步驟的識別碼。 此值可能與對應的步驟記錄不符；請勿單獨依賴它來連線記錄。 |
+| `previousJourneyNodeID` | 符合`AJOB2B-1_5_4-account_journey_node` (`_id`) | 帳戶在步驟之間移動時上一個歷程步驟的識別碼。 |
 | `buyingGroupID` | 符合`AJOB2B-1_5_4-buying_group` (`_id`) | 當節點變更為購買群組歸因時，購買群組識別碼。 |
-| `lastUpdatedDate` |  | 記錄更新時間。 目前空白；使用活動日期的時間戳記。 |
+| `lastUpdatedDate` |  | 記錄的最新資料更新。 |
 
 ## `AJOB2B-1_5_4-buying_group_event`
 
-每筆記錄會擷取購買群組狀態的變更，包括新狀態及其變更時間。 目前未填入新階段欄位。
+每筆記錄會擷取購買群組狀態或階段的變更，包括新值和變更時間。
 
 **格式：**&#x200B;相關記錄格式
+
+`eventType`會識別變更型別。 使用`newStatus`報告狀態變更，使用`newStage`報告階段變更。 下表說明各種變更的欄位。
 
 ### 購買群組狀態已變更(`buyingGroup.changeStatus`)
 
@@ -330,12 +330,18 @@ ht-degree: 6%
 | `timestamp` |  | 活動發生的時間。 |
 | `buyingGroupID` | 符合`AJOB2B-1_5_4-buying_group` (`_id`) | 購買群組識別碼。 |
 | `newStatus` |  | 新狀態值。 |
-| `newStage` |  | 新的購買群組階段。 目前空白。 |
 | `lastUpdatedDate` |  | 記錄更新時間。 |
 
->[!NOTE]
->
->**可用性備註：**&#x200B;使用`newStatus`報告狀態變更。 請勿使用`newStage`來報告階段變更，因為它目前為空白。
+### 購買群組階段已變更(`buyingGroup.changeStage`)
+
+| 欄位名稱 | 關係 | 它告訴您的內容 |
+|------------|-------------|-------------|
+| `_id` | 記錄ID | 活動識別碼。 |
+| `eventType` |  | `buyingGroup.changeStage`. |
+| `timestamp` |  | 活動發生的時間。 |
+| `buyingGroupID` | 符合`AJOB2B-1_5_4-buying_group` (`_id`) | 購買群組識別碼。 |
+| `newStage` |  | 變更發生時記錄的新階段名稱。 |
+| `lastUpdatedDate` |  | 記錄更新時間。 |
 
 ## `AJOB2B-1_5-person_event`
 
