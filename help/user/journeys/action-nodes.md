@@ -52,8 +52,8 @@ ht-degree: 3%
 | [!UICONTROL 從歷程移除帳戶] | Select即時帳戶歷程 |
 | [!UICONTROL 從帳戶清單移除] | Select即時靜態帳戶清單 |
 | [!UICONTROL 更新帳戶設定檔] | Select屬性<br/>新值 |
-| [!UICONTROL 更新購買群組階段] | 選取方案興趣<br/>選取購買群組階段 |
-| [!UICONTROL 更新購買群組狀態] | 選取方案興趣<br/>狀態（必要，最多50個字元） |
+| [!UICONTROL 更新購買群組階段] | Select解決方案興趣<br/>Select購買團體階段 |
+| [!UICONTROL 更新購買群組狀態] | Select解決方案興趣<br/>狀態（必要，最多50個字元） |
 
 >[!NOTE]
 >
@@ -71,7 +71,7 @@ ht-degree: 3%
 
 1. 在右側的節點屬性中，選擇動作的&#x200B;**[!UICONTROL 帳戶]**。
 
-1. 從清單中選取動作，並設定該動作的任何值。
+1. Select清單中的動作，並設定該動作的任何值。
 
    ![歷程節點 — 對帳戶採取動作](./assets/node-take-action-account.png){width="700" zoomable="yes"}
 
@@ -91,7 +91,7 @@ ht-degree: 3%
 
 新增啟動至目的地節點(_T):_
 
-1. 在歷程畫布中選取&#x200B;_執行動作_&#x200B;節點後，將帳戶&#x200B;**上的**&#x200B;動作設定為&#x200B;**[!UICONTROL 啟用到目的地]**。
+1. 在歷程畫布中選取&#x200B;_執行動作_&#x200B;節點後，將帳戶&#x200B;]**上的**[!UICONTROL &#x200B;動作設定為&#x200B;**[!UICONTROL 啟用到目的地]**。
 
 1. 按一下&#x200B;**[!UICONTROL Select目的地]**。
 
@@ -107,7 +107,7 @@ ht-degree: 3%
 
 新增從目的地節點&#x200B;:_停用的(_T)
 
-1. 在歷程畫布中選取&#x200B;_執行動作_&#x200B;節點後，將帳戶&#x200B;**上的**&#x200B;動作設定為&#x200B;**[!UICONTROL 從目的地]**&#x200B;停用。
+1. 在歷程畫布中選取&#x200B;_執行動作_&#x200B;節點後，將帳戶&#x200B;]**上的**[!UICONTROL &#x200B;動作設定為&#x200B;**[!UICONTROL 從目的地]**&#x200B;停用。
 
    ![歷程節點 — 對帳戶採取動作 — 從目的地功能表停用](./assets/node-deactivate-destination-menu.png){width="500" zoomable="yes"}
 
@@ -139,8 +139,8 @@ ht-degree: 3%
 | | [!UICONTROL 傳送電子郵件] | <li>帳戶歷程 <li>人員歷程 | <li>建立電子郵件 <li>傳送時間最佳化（選用，僅限個人歷程） |
 | | [!UICONTROL 傳送簡訊] | <li>帳戶歷程 | <li>建立簡訊 |
 | | [!UICONTROL 傳送WhatsApp] | <li>帳戶歷程 | <li>建立WhatsApp訊息 |
-| | [!UICONTROL 更新個人設定檔] | <li>帳戶歷程 <li>人員歷程 | <li>選取人員屬性 <li>設定新值 |
-| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL 新增至Marketo要求行銷活動] | <li>帳戶歷程 <li>人員歷程 | <li>選取 Marketo Engage 工作區 <li>選取請求行銷活動 |
+| | [!UICONTROL 更新個人設定檔] | <li>帳戶歷程 <li>人員歷程 | <li>Select個人屬性 <li>設定新值 |
+| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL 新增至Marketo要求行銷活動] | <li>帳戶歷程 <li>人員歷程 | <li>選取 Marketo Engage 工作區 <li>Select請求行銷活動 |
 | | [!UICONTROL 新增至Marketo清單] | <li>帳戶歷程 <li>人員歷程 | <li>外部Marketo連線的名稱 <li>清單名稱 |
 | | [!UICONTROL 從Marketo清單移除] | <li>帳戶歷程 <li>人員歷程 | <li>外部Marketo連線的名稱 <li>清單名稱 |
 
@@ -152,7 +152,7 @@ ht-degree: 3%
 
 1. （_僅帳戶歷程_）在右側的節點屬性中，為動作內容選擇&#x200B;**[!UICONTROL 人員]**。
 
-1. 從清單中選取動作，並設定該動作的任何值。
+1. Select清單中的動作，並設定該動作的任何值。
 
    ![歷程節點 — 對人員採取動作](./assets/node-take-action-people.png){width="700" zoomable="yes"}
 
@@ -164,7 +164,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 使用此動作將個人設定檔新增到即時個人歷程。 當人員進入動作節點時，系統會將他們新增為指定人員歷程的對象成員。
 
-使用&#x200B;**[!UICONTROL 選取即時個人歷程]**&#x200B;選取器來指定您想要新增個人設定檔的個人歷程。 您可以在欄位中輸入文字以篩選清單。
+使用&#x200B;**[!UICONTROL Select即時個人歷程]**&#x200B;選擇器來指定您要將個人設定檔新增到的個人歷程。 您可以在欄位中輸入文字以篩選清單。
 
 ![採取動作 — 將人員新增到（其他）歷程](./assets/node-action-add-to-person-journey.png){width="300"}
 
@@ -183,7 +183,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 選取此以人物為基礎的動作時，您可以建立新的外部對象，或從現有外部對象清單中選取。
 
 * 針對現有對象，您可以選擇僅在[!DNL Journey Optimizer B2B Edition]中建立的外部客戶對象。
-* 當您建立對象並將其用於此歷程動作時，請務必連線到目的地。 如需詳細資訊，請參閱[!DNL Experience Platform]檔案中的[建立新的目的地連線](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/connect-destination){target="_blank"}和[啟用總覽](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/activate/activation-overview#activate-audiences-from-the-destinations-catalog){target="_blank"}。
+* 當您建立對象並將其用於此歷程動作時，請務必連線到目的地。 如需詳細資訊，請參閱[!DNL Experience Platform]檔案中的[建立新的目的地連線](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/connect-destination){target="_blank"}和[啟用總覽](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/activate/activation-overview#activate-audiences-from-the-destinations-catalog){target="_blank"}。
 
 ![影片](../../assets/do-not-localize/icon-video.svg){width="30"} [觀看付費媒體協調流程的影片概觀](../data/linkedin-account-matched-audiences.md#orchestrate-paid-media-engagement)
 
@@ -209,7 +209,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 使用現有的對象(_T):_
 
-1. 按一下&#x200B;**[!UICONTROL 選取外部客戶對象]**。
+1. 按一下&#x200B;**[!UICONTROL Select外部客戶對象]**。
 
 1. 在對話方塊中，選取您要使用的對象。
 
@@ -313,7 +313,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 +++[!UICONTROL 更新個人設定檔]
 
-使用此動作來變更[人員設定檔屬性](../admin/field-mapping.md#xdm-business-person-attributes)的值。 選取屬性，然後設定新值。
+使用此動作來變更[人員設定檔屬性](../admin/field-mapping.md#xdm-business-person-attributes)的值。 Select屬性，然後設定新值。
 
 ![採取動作 — 更新人員設定檔](./assets/node-action-update-person-profile.png){width="300"}
 
@@ -337,7 +337,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 +++[!UICONTROL 新增至Marketo要求行銷活動]
 
-使用此動作將人員設定檔新增至連線之Marketo Engage執行個體中的[請求行銷活動](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/request-campaign){target="_blank"}。
+使用此動作將人員設定檔新增至連線之Marketo Engage執行個體中的[請求行銷活動](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/request-campaign){target="_blank"}。
 
 首先，選取連線的Marketo Engage執行個體。 接著，選取要求促銷活動名稱。
 
@@ -347,7 +347,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 +++[!UICONTROL 新增至Marketo清單]
 
-使用此動作將人員新增至連線的Marketo Engage執行個體中的[靜態清單](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"}。
+使用此動作將人員新增至連線的Marketo Engage執行個體中的[靜態清單](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"}。
 
 首先，選取連線的Marketo Engage執行個體。 接著，選取清單名稱。
 
@@ -357,7 +357,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 +++[!UICONTROL 從Marketo清單移除]
 
-使用此動作從Marketo Engage中的[靜態清單](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"}移除人員。
+使用此動作從Marketo Engage中的[靜態清單](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"}移除人員。
 
 首先，選取連線的Marketo Engage執行個體。 接著，選取清單名稱。
 
@@ -367,4 +367,4 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 ## 概觀影片
 
->[!VIDEO](https://video.tv.adobe.com/v/3443256/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3443207/?learn=on)
