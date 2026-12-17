@@ -52,8 +52,8 @@ ht-degree: 3%
 | [!UICONTROL 從歷程移除帳戶] | Select即時帳戶歷程 |
 | [!UICONTROL 從帳戶清單移除] | Select即時靜態帳戶清單 |
 | [!UICONTROL 更新帳戶設定檔] | Select屬性<br/>新值 |
-| [!UICONTROL 更新購買群組階段] | 選取方案興趣<br/>選取購買群組階段 |
-| [!UICONTROL 更新購買群組狀態] | 選取方案興趣<br/>狀態（必要，最多50個字元） |
+| [!UICONTROL 更新購買群組階段] | Select解決方案興趣<br/>Select購買團體階段 |
+| [!UICONTROL 更新購買群組狀態] | Select解決方案興趣<br/>狀態（必要，最多50個字元） |
 
 >[!NOTE]
 >
@@ -71,7 +71,7 @@ ht-degree: 3%
 
 1. 在右側的節點屬性中，選擇動作的&#x200B;**[!UICONTROL 帳戶]**。
 
-1. 從清單中選取動作，並設定該動作的任何值。
+1. Select清單中的動作，並設定該動作的任何值。
 
    ![歷程節點 — 對帳戶採取動作](./assets/node-take-action-account.png){width="700" zoomable="yes"}
 
@@ -139,8 +139,8 @@ ht-degree: 3%
 | | [!UICONTROL 傳送電子郵件] | <li>帳戶歷程 <li>人員歷程 | <li>建立電子郵件 <li>傳送時間最佳化（選用，僅限個人歷程） |
 | | [!UICONTROL 傳送簡訊] | <li>帳戶歷程 | <li>建立簡訊 |
 | | [!UICONTROL 傳送WhatsApp] | <li>帳戶歷程 | <li>建立WhatsApp訊息 |
-| | [!UICONTROL 更新個人設定檔] | <li>帳戶歷程 <li>人員歷程 | <li>選取人員屬性 <li>設定新值 |
-| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL 新增至Marketo要求行銷活動] | <li>帳戶歷程 <li>人員歷程 | <li>選取 Marketo Engage 工作區 <li>選取請求行銷活動 |
+| | [!UICONTROL 更新個人設定檔] | <li>帳戶歷程 <li>人員歷程 | <li>Select個人屬性 <li>設定新值 |
+| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL 新增至Marketo要求行銷活動] | <li>帳戶歷程 <li>人員歷程 | <li>選取 Marketo Engage 工作區 <li>Select請求行銷活動 |
 | | [!UICONTROL 新增至Marketo清單] | <li>帳戶歷程 <li>人員歷程 | <li>外部Marketo連線的名稱 <li>清單名稱 |
 | | [!UICONTROL 從Marketo清單移除] | <li>帳戶歷程 <li>人員歷程 | <li>外部Marketo連線的名稱 <li>清單名稱 |
 
@@ -152,7 +152,7 @@ ht-degree: 3%
 
 1. （_僅帳戶歷程_）在右側的節點屬性中，為動作內容選擇&#x200B;**[!UICONTROL 人員]**。
 
-1. 從清單中選取動作，並設定該動作的任何值。
+1. Select清單中的動作，並設定該動作的任何值。
 
    ![歷程節點 — 對人員採取動作](./assets/node-take-action-people.png){width="700" zoomable="yes"}
 
@@ -164,7 +164,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 使用此動作將個人設定檔新增到即時個人歷程。 當人員進入動作節點時，系統會將他們新增為指定人員歷程的對象成員。
 
-使用&#x200B;**[!UICONTROL 選取即時個人歷程]**&#x200B;選取器來指定您想要新增個人設定檔的個人歷程。 您可以在欄位中輸入文字以篩選清單。
+使用&#x200B;**[!UICONTROL Select即時個人歷程]**&#x200B;選擇器來指定您要將個人設定檔新增到的個人歷程。 您可以在欄位中輸入文字以篩選清單。
 
 ![採取動作 — 將人員新增到（其他）歷程](./assets/node-action-add-to-person-journey.png){width="300"}
 
@@ -209,7 +209,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 使用現有的對象(_T):_
 
-1. 按一下&#x200B;**[!UICONTROL 選取外部客戶對象]**。
+1. 按一下&#x200B;**[!UICONTROL Select外部客戶對象]**。
 
 1. 在對話方塊中，選取您要使用的對象。
 
@@ -313,7 +313,7 @@ Journey Optimizer B2B以人物為基礎的動作，專門設計用於透過已�
 
 +++[!UICONTROL 更新個人設定檔]
 
-使用此動作來變更[人員設定檔屬性](../admin/field-mapping.md#xdm-business-person-attributes)的值。 選取屬性，然後設定新值。
+使用此動作來變更[人員設定檔屬性](../admin/field-mapping.md#xdm-business-person-attributes)的值。 Select屬性，然後設定新值。
 
 ![採取動作 — 更新人員設定檔](./assets/node-action-update-person-profile.png){width="300"}
 
